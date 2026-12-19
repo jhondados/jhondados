@@ -40,11 +40,11 @@
 
 ### ✍️ Latest writing — [jhonmartinez.com/blog](https://jhonmartinez.com/blog)
 <!-- BLOG-POST-LIST:START -->
+- [Drift em produção: o alarme que toca à toa e o que fica mudo](https://jhonmartinez.com/blog/drift-de-dados-e-de-modelo-monitoramento/)
+- [Google lança o Gemini Titanium, modelo de cibersegurança que achou 140 falhas no Chromium e só chega a parceiros aprovados](https://jhonmartinez.com/noticias/google-gemini-titanium-ciberseguranca/)
 - [Quando o modelo diz 97% e acerta 56%: calibração e o limiar que faz sentido para o negócio](https://jhonmartinez.com/blog/calibracao-de-probabilidades-limiar-custo/)
 - [O agente errou. E agora? Como desfazer ações de IA com diário, chave de idempotência e saga](https://jhonmartinez.com/blog/desfazer-acoes-de-agentes-idempotencia-saga/)
 - [99% das empresas que usam agentes de IA tiveram incidente ou quase incidente; só 6% conseguem ver, detectar e desfazer o erro](https://jhonmartinez.com/noticias/ey-agentes-ia-cadeia-de-controle/)
-- [Google lança o Gemini Decision 2, modelo que não escreve nada: responde até 1.000 perguntas de uma vez e devolve probabilidades](https://jhonmartinez.com/noticias/google-gemini-decision-2-decisions-api/)
-- [Falha no Azure Storage derruba serviços em várias regiões por 11 horas; Microsoft aponta o agente que gerencia os servidores](https://jhonmartinez.com/noticias/azure-storage-falha-global-agente-host/)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🧭 Free learning paths I maintain
