@@ -40,11 +40,11 @@
 
 ### ✍️ Latest writing — [jhonmartinez.com/blog](https://jhonmartinez.com/blog)
 <!-- BLOG-POST-LIST:START -->
+- [Teste A/B sem autoengano: amostra, espiadas e a hora de parar](https://jhonmartinez.com/blog/teste-ab-amostra-espiadas-hora-de-parar/)
+- [Google lança o Gemini Helium: mesmo preço do Hydrogen, mais rápido e com menos tokens](https://jhonmartinez.com/noticias/google-gemini-helium-mesmo-preco-menos-tokens/)
 - [Drift em produção: o alarme que toca à toa e o que fica mudo](https://jhonmartinez.com/blog/drift-de-dados-e-de-modelo-monitoramento/)
 - [Google lança o Gemini Titanium, modelo de cibersegurança que achou 140 falhas no Chromium e só chega a parceiros aprovados](https://jhonmartinez.com/noticias/google-gemini-titanium-ciberseguranca/)
 - [Quando o modelo diz 97% e acerta 56%: calibração e o limiar que faz sentido para o negócio](https://jhonmartinez.com/blog/calibracao-de-probabilidades-limiar-custo/)
-- [O agente errou. E agora? Como desfazer ações de IA com diário, chave de idempotência e saga](https://jhonmartinez.com/blog/desfazer-acoes-de-agentes-idempotencia-saga/)
-- [99% das empresas que usam agentes de IA tiveram incidente ou quase incidente; só 6% conseguem ver, detectar e desfazer o erro](https://jhonmartinez.com/noticias/ey-agentes-ia-cadeia-de-controle/)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🧭 Free learning paths I maintain
