@@ -40,11 +40,11 @@
 
 ### ✍️ Latest writing — [jhonmartinez.com/blog](https://jhonmartinez.com/blog)
 <!-- BLOG-POST-LIST:START -->
+- [Tiraram a IA na hora da prova. Veja quem foi pior](https://jhonmartinez.com/blog/tiraram-a-ia-na-hora-da-prova/)
+- [A IA escreveu o SQL, ele rodou e o número está errado](https://jhonmartinez.com/blog/sql-gerado-por-ia-numero-errado/)
+- [Ataque com IA atinge contas de mais de 50 empresas de pagamento na China, e a ordem falsa saiu do sistema da própria empresa](https://jhonmartinez.com/noticias/ataque-ia-china-pagamentos-erp-banco/)
 - [Teste A/B sem autoengano: amostra, espiadas e a hora de parar](https://jhonmartinez.com/blog/teste-ab-amostra-espiadas-hora-de-parar/)
 - [Google lança o Gemini Helium: mesmo preço do Hydrogen, mais rápido e com menos tokens](https://jhonmartinez.com/noticias/google-gemini-helium-mesmo-preco-menos-tokens/)
-- [Drift em produção: o alarme que toca à toa e o que fica mudo](https://jhonmartinez.com/blog/drift-de-dados-e-de-modelo-monitoramento/)
-- [Google lança o Gemini Titanium, modelo de cibersegurança que achou 140 falhas no Chromium e só chega a parceiros aprovados](https://jhonmartinez.com/noticias/google-gemini-titanium-ciberseguranca/)
-- [Quando o modelo diz 97% e acerta 56%: calibração e o limiar que faz sentido para o negócio](https://jhonmartinez.com/blog/calibracao-de-probabilidades-limiar-custo/)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🧭 Free learning paths I maintain
