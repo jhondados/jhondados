@@ -38,6 +38,15 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0b1f4d?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Observability-0b1f4d?style=flat-square&logo=grafana&logoColor=white)
 
+### 🔬 Selected projects
+Study projects with fictional data and automated tests.
+
+- **[Agent Eval Lab](https://github.com/jhondados/agent-eval-lab)** tests AI agents by what they change in a simulated store. It repeats each task, compares versions and shows every tool call on a dashboard.
+- **[RAG Quality Lab](https://github.com/jhondados/rag-quality-lab)** answers questions about documents with citations and permissions, and measures its own quality on labeled questions.
+- **[LLM Security Red Teaming](https://github.com/jhondados/llm-security-red-teaming)** finds system prompt leaks with a planted secret.
+- **[RAG Evaluation Framework](https://github.com/jhondados/rag-evaluation-framework)** scores RAG answers with RAGAS metrics and an LLM judge.
+- **[Vertex AI Agent Loop](https://github.com/jhondados/vertex-ai-multi-agent-framework)** is a small Gemini agent with tools, memory and a step limit.
+
 ### ✍️ Latest writing — [jhonmartinez.com/blog](https://jhonmartinez.com/blog)
 <!-- BLOG-POST-LIST:START -->
 - [Tiraram a IA na hora da prova. Veja quem foi pior](https://jhonmartinez.com/blog/tiraram-a-ia-na-hora-da-prova/)
