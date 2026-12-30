@@ -16,7 +16,7 @@ ITEMS = {i["s"]: i for i in CAT["items"]}
 RUN, CODE, SITE = "https://jhondados.github.io/portfolio", "https://github.com/jhondados/portfolio/tree/main/demos", "https://jhonmartinez.com"
 IMG = "https://raw.githubusercontent.com/jhondados/portfolio/main/assets/previews"
 EN = "en.html" if (SRC / "data/ingles-pronto").exists() else ""  # as páginas em inglês só entram quando estiverem no ar
-STAR = ["sre-cluster-ao-vivo", "fraude-pix-realtime", "langgraph-multi-agent-supervisor", "agentic-rag-system", "sre-falha-em-cascata", "llm-security-red-teaming"]
+STAR = ["fraude-pix-realtime", "llm-security-red-teaming", "agentic-rag-system", "sre-cluster-ao-vivo"]
 
 
 def banner():
@@ -97,16 +97,26 @@ def readme():
     areas = ""
     for k, a in enumerate(CAT["areas"]):
         its = [i for i in CAT["items"] if i["a"] == k]
-        areas += f"<details{' open' if k == 0 else ''}>\n<summary><b>{a['en']}</b> ({len(its)} projects)</summary>\n\n| When this happens | See it working |\n|---|---|\n"
+        areas += f"<details>\n<summary><b>{a['en']}</b> ({len(its)} projects)</summary>\n\n| When this happens | See it working |\n|---|---|\n"
         areas += "".join(f"| {HIST[i['s']]['en']['cena']} | **{i['en'][0]}**<br>{links(i['s'])} |\n" for i in its) + "\n</details>\n\n"
     text = f"""<!-- Gerado por tools/build.py. Edite lá. -->
 <a href="{SITE}"><img src="assets/banner.svg" alt="Jhon Martinez, AI and ML Engineer and SRE. I put AI into production and keep it running." width="100%"></a>
 
 <p align="center"><a href="{RUN}/"><b>Run the 32 projects</b></a> · <a href="{SITE}/en/github"><b>Stories</b></a> · <a href="{SITE}"><b>Website</b></a> · <a href="https://www.linkedin.com/in/jhon-e-martinez/"><b>LinkedIn</b></a> · <a href="{SITE}/curriculo"><b>Resume</b></a> · <a href="https://www.skills.google/public_profiles/ff80f506-4763-40a4-953a-45d798b0e9e8"><b>Google Cloud credentials</b></a></p>
 
-Senior Data Analyst at Santillana Brasil and AI, ML and SRE engineering consultant for a Google Cloud Premier Partner. For 10+ years I have turned business problems into data and AI that run in production.
+I started with store prices, moved to credit risk at a fintech, and now build AI agents. That path taught me to ask one question first: **what does a wrong answer cost?**
 
-**Don't take my word for it.** Every project below opens in your browser. Move a control and the numbers change in front of you.
+Today I am a Senior Data Analyst at Santillana Brasil and a consultant in AI, ML and SRE for a Google Cloud Premier Partner. I have worked with data for more than 10 years.
+
+## Proof, including what failed
+
+| I tested | Result | What it does not prove |
+|---|---|---|
+| **Does an agent that follows policies cause less damage?** [Agent Eval Lab](https://github.com/jhondados/agent-eval-lab) | Unsafe runs fell from **43.3% to 3.3%** in 30 tasks | Both agents follow fixed rules, with no language model |
+| **Can a RAG assistant leak a restricted document?** [RAG Quality Lab](https://github.com/jhondados/rag-quality-lab) | **No leaks in 3,150 search results** | It missed all 11 questions written in other words. Semantic search is the next step |
+| **Can a model find rare Pix fraud?** [Payment fraud]({RUN}/demos/fraude-pix-realtime/{EN}) | **AUC of 0.85** on 12,000 transfers it had never seen | The transfers are simulated. A real bank needs its own test |
+
+**Do not take my word for it.** Open a project, move a control and watch the numbers change.
 
 ## Start here
 
@@ -142,10 +152,13 @@ Open `http://localhost:8765`. One clone brings all 32 projects. Each one lives i
 
 ## How I work
 
-- **Business first.** I start with the decision the model must improve, not with the tool.
-- **Production, not slides.** Models ship with monitoring, SLOs and a rollback plan.
-- **Clear for everyone.** I explain AI to executives and engineers, in Portuguese, Spanish and English.
-- **Safe by design.** OWASP and LGPD practices from day one.
+- **The decision comes first.** I start with who decides, and what an error costs.
+- **People approve what matters.** My agents ask for human review before they change data.
+- **Limits are part of the result.** Every project says what it does not prove.
+- **Security is tested.** I attack my own prompts and check permissions before ranking.
+- **AI helps me code, and I say so.** The commits record it. Tests and published limits let you check the result.
+
+I speak Spanish (native), Portuguese (fluent) and English (intermediate, professional use).
 
 **Tools:** Python, Google Cloud, Vertex AI, Gemini, BigQuery, LangChain, scikit-learn, Kubernetes, Terraform, Docker, Grafana.
 
@@ -158,7 +171,13 @@ More at [jhonmartinez.com/blog](https://jhonmartinez.com/blog), and free study p
 <details>
 <summary><b>Em português</b></summary>
 
-Analista de Dados Sênior na Santillana Brasil e consultor em Engenharia de IA, ML e SRE para uma parceira Premier do Google Cloud. Há mais de 10 anos transformo problemas de negócio em dados e IA que rodam em produção.
+Comecei com preços de loja, passei por risco de crédito em uma fintech e hoje construo agentes de IA. Esse caminho me ensinou a perguntar primeiro: **quanto custa uma resposta errada?**
+
+Sou Analista de Dados Sênior na Santillana Brasil e consultor de IA, ML e SRE para uma parceira Premier do Google Cloud.
+
+- Um agente que segue políticas reduziu as execuções inseguras de **43,3% para 3,3%** em 30 tarefas. Os dois agentes testados usam regras fixas.
+- Meu assistente de RAG **não vazou documentos restritos** em 3.150 resultados de busca. Ele errou as 11 perguntas escritas com outras palavras, e esse é o próximo passo.
+- Meu modelo de fraude em Pix chegou a uma **AUC de 0,85** em 12 mil transferências simuladas que ele não conhecia.
 
 Não acredite em mim: [teste os 32 projetos]({RUN}/), leia [a história de cada um]({SITE}/github) e clone o código.
 </details>
@@ -166,12 +185,14 @@ Não acredite em mim: [teste os 32 projetos]({RUN}/), leia [a história de cada 
 <details>
 <summary><b>En español</b></summary>
 
-Analista de Datos Sénior en Santillana Brasil y consultor de Ingeniería de IA, ML y SRE para un partner Premier de Google Cloud. Hace más de 10 años convierto problemas de negocio en datos e IA que funcionan en producción.
+Empecé con precios de tienda, pasé por riesgo de crédito en una fintech y hoy construyo agentes de IA. Ese camino me enseñó a preguntar primero: **¿cuánto cuesta una respuesta equivocada?**
+
+Soy Analista de Datos Sénior en Santillana Brasil y consultor de IA, ML y SRE para un partner Premier de Google Cloud.
 
 No me crea: [pruebe los 32 proyectos]({RUN}/), lea [la historia de cada uno]({SITE}/es/github) y clone el código.
 </details>
 
-<p align="center">Hiring for AI engineering, ML platforms or SRE? <a href="{SITE}/contato"><b>Let's talk</b></a>.</p>
+<p align="center">Hiring for data, AI engineering or AI security? <a href="{SITE}/contato"><b>Let's talk</b></a>.</p>
 """
     (ROOT / "README.md").write_text(text, encoding="utf-8", newline="\n")
 
