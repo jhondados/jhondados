@@ -1,7 +1,7 @@
 <!-- Gerado por tools/build.py. Edite lá. -->
 <a href="https://jhonmartinez.com"><img src="assets/banner.svg" alt="Jhon Martinez, AI and ML Engineer and SRE. I put AI into production and keep it running." width="100%"></a>
 
-<p align="center"><a href="https://jhondados.github.io/portfolio/"><b>Run the 32 projects</b></a> · <a href="https://jhonmartinez.com/en/github"><b>Stories</b></a> · <a href="https://jhonmartinez.com"><b>Website</b></a> · <a href="https://www.linkedin.com/in/jhon-e-martinez/"><b>LinkedIn</b></a> · <a href="https://jhonmartinez.com/curriculo"><b>Resume</b></a> · <a href="https://www.skills.google/public_profiles/ff80f506-4763-40a4-953a-45d798b0e9e8"><b>Google Cloud credentials</b></a></p>
+<p align="center"><a href="https://jhondados.github.io/portfolio/"><b>Run the projects</b></a> · <a href="https://jhonmartinez.com/en/github"><b>Stories</b></a> · <a href="https://jhonmartinez.com"><b>Website</b></a> · <a href="https://www.linkedin.com/in/jhon-e-martinez/"><b>LinkedIn</b></a> · <a href="https://jhonmartinez.com/curriculo"><b>Resume</b></a> · <a href="https://www.skills.google/public_profiles/ff80f506-4763-40a4-953a-45d798b0e9e8"><b>Google Cloud credentials</b></a></p>
 
 I started with store prices, moved to credit risk at a fintech, and now build AI agents. That path taught me to ask one question first: **what does a wrong answer cost?**
 
@@ -16,6 +16,16 @@ Today I am a Senior Data Analyst at Santillana Brasil and a consultant in AI, ML
 | **Can a model find rare Pix fraud?** [Payment fraud](https://jhondados.github.io/portfolio/demos/fraude-pix-realtime/) | **AUC of 0.85** on 12,000 transfers it had never seen | The transfers are simulated. A real bank needs its own test |
 
 **Do not take my word for it.** Open a project, move a control and watch the numbers change.
+
+## New: three cybersecurity projects
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://jhondados.github.io/radar-vulnerabilidades-exploradas/en/"><img src="https://raw.githubusercontent.com/jhondados/portfolio/main/assets/previews/radar-vulnerabilidades-exploradas-en.webp" alt="Screen of The intrusion radar" width="100%"></a><br><b>The intrusion radar</b><br>The list has hundreds of flaws and one person to fix them. Where to start?<br><br><a href="https://jhondados.github.io/radar-vulnerabilidades-exploradas/en/"><b>Run it</b></a> · <a href="https://github.com/jhondados/radar-vulnerabilidades-exploradas">Code</a></td>
+<td width="33%" valign="top"><a href="https://jhondados.github.io/seguranca-agentes-ia/en/"><img src="https://raw.githubusercontent.com/jhondados/portfolio/main/assets/previews/seguranca-agentes-ia-en.webp" alt="Screen of The robot and the scammer" width="100%"></a><br><b>The robot and the scammer</b><br>The bank’s robot opens an ordinary email. Inside it is an order nobody sees.<br><br><a href="https://jhondados.github.io/seguranca-agentes-ia/en/"><b>Run it</b></a> · <a href="https://github.com/jhondados/seguranca-agentes-ia">Code</a></td>
+<td width="33%" valign="top"><a href="https://jhondados.github.io/biometria-comportamental/en/"><img src="https://raw.githubusercontent.com/jhondados/portfolio/main/assets/previews/biometria-comportamental-en.webp" alt="Screen of The impostor detector" width="100%"></a><br><b>The impostor detector</b><br>The password is right. The way it is typed is not.<br><br><a href="https://jhondados.github.io/biometria-comportamental/en/"><b>Run it</b></a> · <a href="https://github.com/jhondados/biometria-comportamental">Code</a></td>
+</tr>
+</table>
 
 ## Start here
 
@@ -54,10 +64,11 @@ Find the scene you know, and open the project that answers it.
 </details>
 
 <details>
-<summary><b>Classification and diagnosis</b> (8 projects)</summary>
+<summary><b>Classification and diagnosis</b> (9 projects)</summary>
 
 | When this happens | See it working |
 |---|---|
+| At 3 a.m., a legitimate account uses the Pix signing key. | **Banking cybersecurity with AI**<br>[**Run it**](https://jhondados.github.io/banking-cybersecurity-soc-ai/) · [Story](https://jhonmartinez.com/en/github/banking-cybersecurity-soc-ai) · [Code](https://github.com/jhondados/banking-cybersecurity-soc-ai) |
 | Pix, Brazil's instant payment, moves money in seconds. So does the scam. | **Payment fraud**<br>[**Run it**](https://jhondados.github.io/portfolio/demos/fraude-pix-realtime/) · [Story](https://jhonmartinez.com/en/github/fraude-pix-realtime) · [Code](https://github.com/jhondados/portfolio/tree/main/demos/fraude-pix-realtime) |
 | "Your credit was denied." "Why?" Silence. | **Explainable credit**<br>[**Run it**](https://jhondados.github.io/portfolio/demos/credit-score-explicavel/) · [Story](https://jhonmartinez.com/en/github/credit-score-explicavel) · [Code](https://github.com/jhondados/portfolio/tree/main/demos/credit-score-explicavel) |
 | The customer said they were leaving for weeks. Just not in words. | **Churn and retention**<br>[**Run it**](https://jhondados.github.io/portfolio/demos/ai-customer-churn-predictor/) · [Story](https://jhonmartinez.com/en/github/ai-customer-churn-predictor) · [Code](https://github.com/jhondados/portfolio/tree/main/demos/ai-customer-churn-predictor) |
@@ -108,7 +119,7 @@ cd portfolio
 python -m http.server 8765
 ```
 
-Open `http://localhost:8765`. One clone brings all 32 projects. Each one lives in its own folder under `demos/`.
+Open `http://localhost:8765`. One clone brings 33 projects. Each one lives in its own folder under `demos/`.
 
 ## Python projects with automated tests
 
@@ -155,7 +166,7 @@ Sou Analista de Dados Sênior na Santillana Brasil e consultor de IA, ML e SRE p
 - Meu assistente de RAG **não vazou documentos restritos** em 3.150 resultados de busca. Ele errou as 11 perguntas escritas com outras palavras, e esse é o próximo passo.
 - Meu modelo de fraude em Pix chegou a uma **AUC de 0,85** em 12 mil transferências simuladas que ele não conhecia.
 
-Não acredite em mim: [teste os 32 projetos](https://jhondados.github.io/portfolio/), leia [a história de cada um](https://jhonmartinez.com/github) e clone o código.
+Não acredite em mim: [teste os projetos](https://jhondados.github.io/portfolio/), leia [a história de cada um](https://jhonmartinez.com/github) e clone o código.
 </details>
 
 <details>
@@ -165,7 +176,7 @@ Empecé con precios de tienda, pasé por riesgo de crédito en una fintech y hoy
 
 Soy Analista de Datos Sénior en Santillana Brasil y consultor de IA, ML y SRE para un partner Premier de Google Cloud.
 
-No me crea: [pruebe los 32 proyectos](https://jhondados.github.io/portfolio/), lea [la historia de cada uno](https://jhonmartinez.com/es/github) y clone el código.
+No me crea: [pruebe los proyectos](https://jhondados.github.io/portfolio/), lea [la historia de cada uno](https://jhonmartinez.com/es/github) y clone el código.
 </details>
 
 <p align="center">Hiring for data, AI engineering or AI security? <a href="https://jhonmartinez.com/contato"><b>Let's talk</b></a>.</p>
